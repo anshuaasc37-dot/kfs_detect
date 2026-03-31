@@ -1,0 +1,16 @@
+# KFS Segmentation Dataset (Final)
+# KFS Segmentation Dataset (Final)
+
+path: C:/Users/acer/OneDrive/Desktop/KFS_FINAL/Merged_Dataset
+
+train: train/images
+val: val/images
+test: test/images   # optional (only if you want testing)
+
+# Number of classes
+nc: 2
+
+# Class names (VERY IMPORTANT ORDER)
+names:
+  0: FAKE
+  1: REAL
